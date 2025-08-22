@@ -1,0 +1,107 @@
+[10:45:10 AM] >> CLKIN#01137
+[10:45:10 AM] ⏰ CLOCK IN → User: 01137
+[10:45:10 AM] ✅ 🕒 ClockIn encolado
+[10:45:47 AM] >> CLKIN#01137
+[10:45:47 AM] ⏰ CLOCK IN → User: 01137
+[10:45:47 AM] ✅ 🕒 ClockIn encolado
+[10:47:12 AM] >> CLKWO#01137~LSC~75~4203
+[10:47:12 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[10:47:12 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[10:47:13 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[10:48:19 AM] >> CLKOUT#01137-4203
+[10:48:22 AM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[10:48:22 AM] ✅ ⏳ ClockOut encolado
+[11:00:43 AM] >> CLKIN#01137
+[11:00:43 AM] ⏰ CLOCK IN → User: 01137
+[11:00:43 AM] ✅ 🕒 ClockIn encolado
+[11:06:13 AM] >> CLKIN#01137
+[11:06:13 AM] ⏰ CLOCK IN → User: 01137
+[11:06:13 AM] ✅ 🕒 ClockIn encolado
+[11:06:48 AM] >> CLKWO#01137~LSC~75~4203
+[11:06:48 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[11:06:48 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[11:06:49 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[11:07:51 AM] >> CLKWO#01137~LSC~75~4203
+[11:07:51 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[11:07:51 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[11:07:52 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[11:08:38 AM] >> CLKOUT#01137-4203
+[11:08:41 AM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[11:08:41 AM] ✅ ⏳ ClockOut encolado
+[11:48:31 AM] >> CLKIN#01137
+[11:48:31 AM] ⏰ CLOCK IN → User: 01137
+[11:48:31 AM] ✅ 🕒 ClockIn encolado
+[11:49:13 AM] >> CLKWO#01137~LSC~75~4203
+[11:49:13 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[11:49:13 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[11:49:14 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[11:51:52 AM] >> CLKWO#01137~LSC~75~4203
+[11:51:52 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[11:51:52 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[11:51:53 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[11:52:47 AM] >> CLKWO#01137~LSC~75~4203
+[11:52:47 AM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[11:52:47 AM] ✅ 📋 WO ClockIn encolado (OP: OP Laser Cutting)
+[11:52:48 AM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:22:10 PM] >> CLKWO#01137~LSC~75~4203
+[12:22:10 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[12:22:10 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[12:22:11 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:33:03 PM] >> CLKWO#01137~LSC~75~4203
+[12:33:03 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[12:33:03 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[12:33:04 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:35:28 PM] >> CLKWO#01137~LSC~75~4203
+[12:35:28 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[12:35:28 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[12:35:29 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:36:35 PM] >> CLKWO#01137~LSC~75~4203
+[12:36:35 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[12:36:35 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[12:36:36 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:39:07 PM] >> CLKWO#01137~LSC~75~4203
+[12:39:07 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[12:39:07 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[12:39:08 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[12:40:04 PM] >> CLKOUT#01137-4203
+[12:40:06 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[12:40:06 PM] ✅ ⏳ ClockOut encolado
+[12:41:22 PM] >> CLKOUT#01137-4203
+[12:41:23 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[12:41:24 PM] ✅ ⏳ ClockOut encolado
+[12:42:10 PM] >> CLKOUT#01137-4203
+[12:42:12 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[12:42:12 PM] ✅ ⏳ ClockOut encolado
+[12:42:43 PM] >> CLKOUT#01137-4203
+[12:42:45 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[12:42:45 PM] ✅ ⏳ ClockOut encolado
+[12:49:29 PM] >> CLKOUT#01137-4203
+[12:49:30 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[12:49:30 PM] ✅ ⏳ ClockOut encolado
+[1:27:43 PM] >> CLKOUT#01137-4203
+[1:27:45 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[1:27:45 PM] ✅ ⏳ ClockOut encolado
+[1:38:02 PM] >> CLKIN#01137
+[1:38:02 PM] ⏰ CLOCK IN → User: 01137
+[1:38:02 PM] ✅ 🕒 ClockIn encolado
+[1:38:32 PM] >> CLKWO#01137~LSC~75~4203
+[1:38:32 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[1:38:32 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[1:38:33 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203
+[1:50:46 PM] >> CLKWO#01137~LSC~75~4203
+[1:50:46 PM] ⚠️ User 01137 already clocked in WO 4203
+[1:59:00 PM] >> CLKWO#01137~LSC~75~4203
+[1:59:00 PM] ⚠️ REYBEL DOMINGUEZ-FUENTES already clocked in WO 4203
+[1:59:00 PM] ❌ Error: show_already_clocked_modal() missing 1 required positional argument: 'root'
+[2:00:02 PM] >> CLKWO#01137~LSC~75~4203
+[2:00:02 PM] ⚠️ User 01137 - REYBEL DOMINGUEZ-FUENTES already clocked in WO 4203
+[2:00:40 PM] >> CLKOUT#01137-4203
+[2:00:42 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[2:00:42 PM] ✅ ⏳ ClockOut encolado
+[2:00:57 PM] >> CLKOUT#01137-4203
+[2:00:58 PM] ⏳ CLOCK OUT → U:01137 | WO:4203 | Qty:1
+[2:00:58 PM] ✅ ⏳ ClockOut encolado
+[2:16:27 PM] >> CLKWO#01137~LSC~75~4203
+[2:16:27 PM] 📋 WORK ORDER CLOCK IN → U:01137 | OP:LSC | PN:75 | WO:4203
+[2:16:27 PM] ✅ 📋 WO ClockIn encolado (OP Laser Cutting)
+[2:16:28 PM] 📋 WO CLOCK IN → U:01137 | OP:LSC (OP Laser Cutting) | PN:75 | WO:4203

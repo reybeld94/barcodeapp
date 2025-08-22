@@ -1,0 +1,126 @@
+[12:00:27 AM] 🧑 User 01137 ready. Awaiting action...
+[12:00:35 AM] ⚠️ Clock In denied. You are already clocked in to another Work Order. Please check at your kiosk.
+[12:00:51 AM] 🧑 User 01137 ready. Awaiting action...
+[12:00:58 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:00:58 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:01:00 AM] ❌ Failed to Clock In WO
+[12:01:39 AM] 🧑 User 01137 ready. Awaiting action...
+[12:01:47 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:01:47 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:02:07 AM] 📋 CLKIN → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:02:07 AM] ✅ Clock In scanned by user 01137 → WO:3136 | OP:OP Laser Cutting | Router:80
+[12:03:54 AM] 🧑 User 01137 ready. Awaiting action...
+[12:04:08 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:136 | Router:80
+[12:04:08 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:04:28 AM] ❌ Failed to Clock In WO
+[12:04:48 AM] 🧑 User 3136 ready. Awaiting action...
+[12:04:54 AM] 🧑 User 01137 ready. Awaiting action...
+[12:05:04 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:05:04 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:05:24 AM] 📋 CLKIN → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:05:24 AM] ✅ Clock In scanned by user 01137 → WO:3136 | OP:OP Laser Cutting | Router:80
+[12:06:14 AM] 🧑 User 01137 ready. Awaiting action...
+[12:06:19 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:06:19 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:06:39 AM] 📋 CLKIN → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:06:39 AM] ✅ Clock In scanned by user 01137 → WO:3136 | OP:OP Laser Cutting | Router:80
+[12:08:23 AM] 🧑 User 01137 ready. Awaiting action...
+[12:08:31 AM] ⚠️ Clock In denied. You are already clocked in to another Work Order. Please check at your kiosk.
+[12:08:45 AM] 🧑 User 3136 ready. Awaiting action...
+[12:08:48 AM] 🧑 User 01137 ready. Awaiting action...
+[12:08:56 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:08:56 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:09:16 AM] 📋 CLKIN → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:09:16 AM] ✅ Clock In scanned by user 01137 → WO:3136 | OP:OP Laser Cutting | Router:80
+[12:10:01 AM] 🧑 User 01137 ready. Awaiting action...
+[12:10:07 AM] ⚠️ Clock In denied. You are already clocked in to another Work Order. Please check at your kiosk.
+[12:10:19 AM] 🧑 User 01137 ready. Awaiting action...
+[12:10:46 AM] 🧑 User 01137 ready. Awaiting action...
+[12:10:57 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:10:57 AM] ✅ 📋 WO ClockIn encolado (51)
+[12:11:17 AM] 📋 CLKIN → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[12:11:17 AM] ✅ Clock In scanned by user 01137 → WO:3136 | OP:OP Laser Cutting | Router:80
+[12:32:06 AM] 🧑 User 01137 ready. Awaiting action...
+[12:32:11 AM] ❌ Invalid or unexpected code: WO#3136
+[12:32:28 AM] 🧑 User 01137 ready. Awaiting action...
+[12:33:13 AM] 🧑 User 01137 ready. Awaiting action...
+[12:33:20 AM] ⏳ CLOCK OUT → U:01137 | WO:3136 | Qty:1
+[12:33:20 AM] ✅ ⏳ ClockOut encolado
+[12:33:43 AM] ✅ Clock Out scanned by user 01137 → WO:3136 | Qty:1
+[1:00:54 AM] 🧑 User 01137 ready. Awaiting action...
+[1:01:10 AM] 🧑 User 01137 ready. Awaiting action...
+[1:01:20 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:01:20 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:01:20 AM] ❌ Failed to Clock In WO
+[1:03:09 AM] 🧑 User 01137 ready. Awaiting action...
+[1:03:18 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:03:18 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:03:18 AM] ❌ Failed to Clock In WO
+[1:07:45 AM] 🧑 User 01137 ready. Awaiting action...
+[1:07:52 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:07:52 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:07:52 AM] ❌ Failed to Clock In WO
+[1:08:20 AM] 🧑 User 01137 ready. Awaiting action...
+[1:08:26 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:08:36 AM] ❌ Error sending Clock In WO: HTTPConnectionPool(host='10.0.0.153', port=8080): Read timed out. (read timeout=10)
+[1:08:36 AM] ❌ Clock In no pudo ser encolado en el servidor
+[1:08:57 AM] 🧑 User 01137 ready. Awaiting action...
+[1:09:05 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:09:15 AM] ❌ Error sending Clock In WO: HTTPConnectionPool(host='10.0.0.153', port=8080): Read timed out. (read timeout=10)
+[1:09:15 AM] ❌ Clock In no pudo ser encolado en el servidor
+[1:09:38 AM] 🧑 User 01137 ready. Awaiting action...
+[1:09:48 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:09:48 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:09:48 AM] ❌ Failed to Clock In WO
+[1:10:42 AM] 🧑 User 01137 ready. Awaiting action...
+[1:10:49 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:10:49 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:10:49 AM] ❌ Failed to Clock In WO
+[1:13:51 AM] 🧑 User 01137 ready. Awaiting action...
+[1:13:57 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:13:57 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:13:57 AM] ❌ Failed to Clock In WO
+[1:20:48 AM] ❌ Invalid or unexpected code: A301137
+[1:20:54 AM] 🧑 User 01137 ready. Awaiting action...
+[1:21:08 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:80
+[1:21:08 AM] ✅ 📋 WO ClockIn encolado (51)
+[1:21:32 AM] ✅ Clock In registrado correctamente para WO 3136
+[1:21:41 AM] 🧑 User 01137 ready. Awaiting action...
+[1:21:51 AM] ⏳ CLOCK OUT → U:01137 | WO:3136 | Qty:1
+[1:21:51 AM] ✅ ⏳ ClockOut encolado
+[9:49:32 AM] 🧑 User 01137 ready. Awaiting action...
+[9:49:38 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[9:49:39 AM] ✅ 📋 WO ClockIn encolado (51)
+[9:50:02 AM] ❌ Clock In no se reflejó en MIE
+[9:50:07 AM] ❌ Invalid or unexpected code: IW3136O51R74
+[9:50:12 AM] 🧑 User 01137 ready. Awaiting action...
+[9:50:14 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[9:50:14 AM] ✅ 📋 WO ClockIn encolado (51)
+[9:50:37 AM] ❌ Clock In no se reflejó en MIE
+[9:51:02 AM] 🧑 User 01137 ready. Awaiting action...
+[9:51:04 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[9:51:04 AM] ✅ 📋 WO ClockIn encolado (51)
+[9:51:27 AM] ✅ Clock In registrado correctamente para WO 3136
+[11:06:36 AM] 🧑 User 01137 ready. Awaiting action...
+[11:07:10 AM] 🧑 User 01137 ready. Awaiting action...
+[11:07:17 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[11:07:17 AM] ✅ 📋 WO ClockIn encolado (51)
+[11:07:40 AM] ❌ Clock In no se reflejó en MIE
+[11:07:49 AM] 🧑 User 01137 ready. Awaiting action...
+[11:07:51 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[11:07:51 AM] ✅ 📋 WO ClockIn encolado (51)
+[11:08:14 AM] ❌ Clock In no se reflejó en MIE
+[11:13:20 AM] 🧑 User 01137 ready. Awaiting action...
+[11:13:24 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[11:13:24 AM] ✅ 📋 WO ClockIn encolado (51)
+[11:13:47 AM] ✅ Clock In registrado correctamente para WO 3136
+[11:16:24 AM] 🧑 User 01137 ready. Awaiting action...
+[11:16:30 AM] ⏳ CLOCK OUT → U:01137 | WO:3136 | Qty:1
+[11:16:30 AM] ✅ ⏳ ClockOut encolado
+[11:27:43 AM] 🧑 User 01137 ready. Awaiting action...
+[11:27:47 AM] 📋 CLKIN WO → U:01137 | OP:OP Laser Cutting | WO:3136 | Router:74
+[11:27:47 AM] ✅ 📋 WO ClockIn encolado (51)
+[11:28:10 AM] ✅ Clock In registrado correctamente para WO 3136
+[11:28:17 AM] 🧑 User 01137 ready. Awaiting action...
+[11:28:23 AM] ⏳ CLOCK OUT → U:01137 | WO:3136 | Qty:1
+[11:28:23 AM] ✅ ⏳ ClockOut encolado
